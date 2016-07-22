@@ -12,11 +12,6 @@
 * Aagam: Validations, prepare test plan, testing, code refactoring, git wiki, other tasks that may arise.
 >
 
-<dt>Design:</dt>
-> 1 [uml diagram](Uml diagram)</dd>
->
-> 2 [Project Description](project description)
-
 <dt>Testing</dt>
 
 Testing Plan:
@@ -41,7 +36,20 @@ Exit Criteria: When all test cases pass.
 >2 [Test Cases](test cases) 
 
 <dt>References</dt>
-1 [bibliography](Bibliography):
+1 Bibliography:
+
+
+    Calculator Buttons
+
+        Gabriel Raymundo, Calculadora Android, https://www.youtube.com/watch?v=m-qVfUz25Es
+
+    Test Cases
+
+        http://www.softwaretestinghelp.com/how-to-write-test-plan-document-software-testing-training-day3/
+
+    Shunting-yard algorithm
+
+        https://en.wikipedia.org/wiki/Shunting-yard_algorithm
 
 
 </d1>
